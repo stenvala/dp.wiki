@@ -22,9 +22,9 @@ function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
 
 List parameters in the order of appearance.
 
-List varargin `(property,value)`-pairs in alphabetical order.
+List `varargin` (Variable-length input argument list) `(property,value)`-pairs in alphabetical order.
 
-If the function is a method of a class, then the first parameter is always named `this`. Explain constructor parameters in the function header.
+If the function is a method of a class, then the first parameter is always named `this`. Explain constructor parameters in the class header.
 
 In `varargin` optional `(property,value)`-pairs are given in Matlab style like
 <pre>
