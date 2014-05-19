@@ -1,4 +1,3 @@
-Welcome to the dp wiki!
-***
+# Welcome to the dp wiki!
 
 [About coding style](codingStyle)
