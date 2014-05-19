@@ -21,6 +21,8 @@ Structure of file header until `function ...`
 function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
 </pre>
 
+If the function is a method of a class, then the first parameter is always named `this`.
+
 In `varargin` optional properties/parameters are set in Matlab style like
 <pre>
 plot(x,y,'linewidth',2)
