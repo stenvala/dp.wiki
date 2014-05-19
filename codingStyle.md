@@ -1,7 +1,6 @@
 # Coding style manual
 
-Structure of top comments
-
+Structure of file header until function ...
 <pre>
 %% mFileName.m
 %
