@@ -1,6 +1,6 @@
 # Coding style manual
 
-Structure of file header until function ...
+Structure of file header until `function ...`
 <pre>
 %% mFileName.m
 %
