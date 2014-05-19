@@ -7,7 +7,7 @@ Structure of file header until `function ...`
 % description of the method
 %
 % parameters:
-%  - parameter name {default value}: description
+%  - parameter name {default value}: description, if varargin is given default parameters should not be used 
 %
 % varargin:
 %  - name {default value}: description
