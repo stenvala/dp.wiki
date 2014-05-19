@@ -33,5 +33,5 @@ defaults.valueA = 1;
 params = setDefaultParameters(defaults,varargin);
 </pre>
 
-
+Then, it is easy to use these as `params.valueA`
 
