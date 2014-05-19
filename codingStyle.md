@@ -1,4 +1,4 @@
-# Coding style manual
+# Short style guide for programming
 
 Structure of file header until the function really starts
 <pre>
