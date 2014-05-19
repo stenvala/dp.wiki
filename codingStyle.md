@@ -1,6 +1,6 @@
 # Coding style manual
 
-Structure of file header until `function ...`
+Structure of file header until the function really starts
 <pre>
 function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
 % Summary of the method.
