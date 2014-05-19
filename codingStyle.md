@@ -20,6 +20,10 @@ function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
 %
 </pre>
 
+Parameters in the order of appearance.
+
+Varargin in alphabetical order.
+
 If the function is a method of a class, then the first parameter is always named `this`.
 
 In `varargin` optional `(property,value)`-pairs are given in Matlab style like
