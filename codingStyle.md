@@ -1,11 +1,11 @@
 # Short style guide for programming
 
-Structure of file header until the function really starts
+The structure of the file header until the function really starts **must** be of following type
 <pre>
 function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
 % Summary of the method.
 %
-% Description of the method.
+% Description of the method. (if applicable)
 %
 % parameters:
 %  - parameter name {default value}: description, if varargin is given default parameters should not be used 
@@ -20,11 +20,11 @@ function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
 %
 </pre>
 
-Parameters in the order of appearance.
+List parameters in the order of appearance.
 
-Varargin in alphabetical order.
+List varargin `(property,value)`-pairs in alphabetical order.
 
-If the function is a method of a class, then the first parameter is always named `this`.
+If the function is a method of a class, then the first parameter is always named `this`. Explain constructor parameters in the function header.
 
 In `varargin` optional `(property,value)`-pairs are given in Matlab style like
 <pre>
