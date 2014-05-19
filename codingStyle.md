@@ -1,0 +1,38 @@
+# Coding style manual
+
+Structure of top comments
+
+<pre>
+%% mFileName.m
+%
+% description of the method
+%
+% parameters:
+%  - parameter name {default value}: description
+%
+% varargin:
+%  - name {default value}: description
+%
+% Created: Name (e-mail)
+% Contributed: Name (e-mail)
+% Contributed: Name (e-mail)
+% ...
+%
+
+function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
+</pre>
+
+In `varargin` optional properties/parameters are set in Matlab style like
+<pre>
+plot(x,y,'linewidth',2)
+</pre>
+
+In `m-file` optional parameters are loaded as
+<pre>
+% first set default values
+defaults.valueA = 1;
+params = setDefaultParameters(defaults,varargin);
+</pre>
+
+
+
