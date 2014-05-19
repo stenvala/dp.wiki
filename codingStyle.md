@@ -38,5 +38,9 @@ defaults.valueA = 1;
 params = setDefaultParameters(defaults,varargin);
 </pre>
 
-Then, it is easy to use these as `params.valueA`
+Then, it is easy to use these as `params.valueA`.
+
+Always end function with `end`, though it is not necessary.
+
+Naming conventions should be quite obvious.
 
