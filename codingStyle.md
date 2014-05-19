@@ -2,28 +2,27 @@
 
 Structure of file header until `function ...`
 <pre>
-%% mFileName.m
+function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
+% Summary of the method.
 %
-% description of the method
+% Description of the method.
 %
 % parameters:
 %  - parameter name {default value}: description, if varargin is given default parameters should not be used 
 %
 % varargin:
-%  - name {default value}: description
+%  - property {default value}: description
 %
 % Created: Name (e-mail)
 % Contributed: Name (e-mail)
 % Contributed: Name (e-mail)
 % ...
 %
-
-function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
 </pre>
 
 If the function is a method of a class, then the first parameter is always named `this`.
 
-In `varargin` optional properties/parameters are set in Matlab style like
+In `varargin` optional `(property,value)`-pairs are given in Matlab style like
 <pre>
 plot(x,y,'linewidth',2)
 </pre>
