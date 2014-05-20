@@ -44,7 +44,7 @@ Then, it is easy to use these as `params.valueA`.
 
 Always end function with `end`, though it is not necessary in Matlab.
 
-Use indent size **2** and Function indenting format **Indent all functions**.
+Use indent size **2** and Function indenting format **Indent all functions**. These can be tuned in Preferences -&gt; Editor/Debugger-&gt;Tab,Language
 
 Naming conventions should be quite obvious.
 
