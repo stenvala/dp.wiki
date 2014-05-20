@@ -26,7 +26,7 @@ List parameters in the order of appearance. Don't use default parameters if you 
 
 List `varargin` (Variable-length input argument list) `(property,value)`-pairs in alphabetical order.
 
-If the function is a method of a class, then the first parameter is always named `this`. Explain constructor parameters in the class header.
+If the function is a method of a class, then the first parameter is always named `this`. Explain constructor parameters in the class header. Write all the methods (including one liners, constructor with certain limitations: add method `constructor` to `private` and call it from actual constructor) to distinct files. Name class folder as `@className` and add all the methods there.
 
 In `varargin` optional `(property,value)`-pairs are given in Matlab style like
 <pre>
