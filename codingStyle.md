@@ -3,21 +3,23 @@
 The structure of the file header until the function really starts **must** be of following type
 <pre>
 function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
-% Summary of the method.
-%
-% Description of the method. (if applicable)
-%
-% parameters:
-%  - parameter name {default value}: description, if varargin is given default parameters should not be used 
-%
-% varargin:
-%  - property {default value}: description
-%
-% Created: Name (e-mail)
-% Contributed: Name (e-mail)
-% Contributed: Name (e-mail)
-% ...
-%
+  % Summary of the method.
+  %
+  % Description of the method. (if applicable)
+  %
+  % parameters:
+  %  - parameter name {default value}: description, if varargin is given default parameters should not be used 
+  %
+  % varargin:
+  %  - property {default value}: description
+  %
+  % Created: Name (e-mail)
+  % Contributed: Name (e-mail)
+  % Contributed: Name (e-mail)
+  % ...
+  %
+
+end
 </pre>
 
 List parameters in the order of appearance.
@@ -40,7 +42,9 @@ params = setDefaultParameters(defaults,varargin);
 
 Then, it is easy to use these as `params.valueA`.
 
-Always end function with `end`, though it is not necessary.
+Always end function with `end`, though it is not necessary in Matlab.
+
+Use following indent size 2 and Function indenting format _Indent all functions_.
 
 Naming conventions should be quite obvious.
 
