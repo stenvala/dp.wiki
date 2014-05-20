@@ -5,7 +5,7 @@ The structure of the file header until the function really starts **must** be of
 function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
   % Summary of the method.
   %
-  % Description of the method. (if applicable)
+  % Description of the method.
   %
   % parameters:
   %  - parameter name {default value}: description
