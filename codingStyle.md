@@ -8,7 +8,7 @@ function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
   % Description of the method. (if applicable)
   %
   % parameters:
-  %  - parameter name {default value}: description, if varargin is given default parameters should not be used 
+  %  - parameter name {default value}: description
   %
   % varargin:
   %  - property {default value}: description
@@ -22,7 +22,7 @@ function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
 end
 </pre>
 
-List parameters in the order of appearance.
+List parameters in the order of appearance. Don't use default parameters if you use `varargin`. Thus, the example fails from this part.
 
 List `varargin` (Variable-length input argument list) `(property,value)`-pairs in alphabetical order.
 
