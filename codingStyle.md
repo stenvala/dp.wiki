@@ -22,7 +22,7 @@ function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
 end
 </pre>
 
-List parameters in the order of appearance. Don't use default parameters if you use `varargin`. Also, if you use `varargin`, don't use `nargin` to test number of arguments. Thus, the example fails from this part.
+List parameters in the order of appearance. Don't use default parameters if you use `varargin`. Thus, the example fails from this part. Also, if you use `varargin`, don't use `nargin` to test the number of arguments. 
 
 List `varargin` (Variable-length input argument list) `(property,value)`-pairs in alphabetical order.
 
