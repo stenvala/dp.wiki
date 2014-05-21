@@ -1,14 +1,14 @@
 # Project structure
 
-## `dpMesh`
+## `@dpMesh`
 
 Class for mesh related BASIC functionalities.
 
-## `dpMeshPro`
+## `@dpMeshPro`
 
 Inherited from `dpMesh`. Students should add their mesh related methods here. For example, everything related to basis functions.
 
-## `dpPostProcess`
+## `@dpPostProcess`
 
 Class for post processing services.
 
