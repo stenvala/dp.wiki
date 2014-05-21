@@ -12,6 +12,10 @@ Inherited from `dpMesh`. Students should add their mesh related methods here. Fo
 
 Class for post processing services.
 
+## `@dpSolver`
+
+Class for solvers.
+
 ## `common`
 
 Common utilities. Not special to this project necessarily. For example, nice replacement for Matlab's `figure`.
