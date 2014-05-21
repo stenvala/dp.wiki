@@ -8,3 +8,4 @@ This platform offers more than is needed, but the most important features are hi
 
 ## Some short guides 
 * [About coding style](codingStyle)
+* [Project structure](projectStructure)
