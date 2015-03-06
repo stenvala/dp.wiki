@@ -4,6 +4,10 @@
 
 Class for mesh related BASIC functionalities.
 
+## `@dpMeshManipulator`
+
+Includes mesh manipulators: for example possibility to remove elements from the mesh etc. Not needed in the labs of the course, but they are useful in other projects.
+
 ## `@dpMeshPro`
 
 Inherited from `dpMesh`. Students should add their mesh related methods here. For example, everything related to basis functions.
