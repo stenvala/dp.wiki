@@ -7,6 +7,9 @@ function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
   %
   % Description of the method.
   %
+  % return values:
+  %  - returnValue1: description
+  %
   % parameters:
   %  - parameter name {default value}: description
   %
