@@ -23,7 +23,7 @@ function [returnValues ...] = mFileName(this, parameter1, parameter2, varargin)
   % ...
   %
 
-  %% Instructions to init varargin
+  %% Instructions to init parameters from varargin
   % first set default parameters
   defaults.property1 = 'value1';
   defaults.property2 = 'value2';
