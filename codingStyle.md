@@ -1,8 +1,9 @@
 # Short style guide for programming
 
 The structure of the file header until the function really starts **must** be of following type
+(use this as the object variable name in class methods)
 <pre>
-function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
+function [returnValues ...] = mFileName(this, parameter1, parameter2, varargin)
   % Summary of the method.
   %
   % Description of the method.
