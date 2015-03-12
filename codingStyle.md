@@ -22,6 +22,17 @@ function [returnValues ...] = mFileName(parameter1, parameter2, varargin)
   % ...
   %
 
+  %% Instructions to init varargin
+  % first set default parameters
+  defaults.property1 = 'value1';
+  defaults.property2 = 'value2';
+
+  param = setDefaultParameters(defaults,varargin);
+  % Now you can use param.property as you wish
+
+  %% Actual method
+
+
 end
 </pre>
 
