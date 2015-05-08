@@ -1,36 +1,48 @@
 # Project structure
 
-## `@dpMesh`
+`dp` is a Matlab package and thus put into a folder whose name is `+dp`. There are several classes and one sub-package that you will extend. 
 
-Class for mesh related BASIC functionalities.
+Classes:
 
-## `@dpMeshManipulator`
+## `@Mesh`
 
-Includes mesh manipulators: for example possibility to remove elements from the mesh etc. Not needed in the labs of the course, but they are useful in other projects.
+Class for mesh related BASIC functionalities. This generates meshes for you and you can fetch the element topology etc.
+
+## `@meshManipulator`
+
+Includes mesh manipulators: for example possibility to remove elements from the mesh etc. Not needed in the labs of the course, but they are useful in other projects. You are not supposed to touch this.
 
 ## `@dpMeshPro`
 
-Inherited from `dpMesh`. Students should add their mesh related methods here. For example, everything related to basis functions.
+Inherited from `dpMesh`. Students should add their mesh related methods here. For example, everything related to basis functions. This you don't need to worry about at all.
 
-## `@dpPostProcess`
+## `@postProcess`
 
-Class for post processing services.
+Class for post processing services. You will develop this.
 
-## `@dpSolver`
+## `@solverBase`
 
-Class for solvers.
+Your solvers are inherited from this. You may add methods to here if they are general to solvers.
 
-## `common`
+## `+solvers`
 
-Common utilities. Not special to this project necessarily. For example, nice replacement for Matlab's `figure`.
+This is where you develop your solvers that the main programs in the `labs/lab_x_` folders use
+
+Then there are two more packages in the root
+
+## `+common`
+
+Common utilities. Not special to this project necessarily. For example, nice replacement for Matlab's `figure`: `common.fig`.
+
+## `+fileExchange`
+
+Utilities from Matlab FileExchange.
+
+And other folders
 
 ## `examples`
 
-Some example scripts for dealing with the mesh object. One can learn from these in initialization of the domain and how to use `dpMesh` when implementing the solvers.
-
-## `fileExchange`
-
-Utilities from Matlab FileExchange.
+Some example scripts for dealing with the mesh object. One can learn from these in initialization of the domain and how to use `dp.@mesh` when implementing the solvers.
 
 ## `labs`
 
@@ -38,6 +50,6 @@ Definitions for the computer labs with example main scripts.
 
 ## Other
 
-* `dpInit` initializes Matlab path so that `labs` and `examples` can be used.
-* There is README.md in every folder that describes why the folder is there.
-* This is licensed under BSD license. Separate licenses may apply for `fileExchange`. See the folders therein for details.
+* `dpInit` initializes Matlab path so that `labs` and `examples` can be used from their location.
+* There is README.md in (almost) every folder that describes why the folder is there.
+* This is licensed under BSD license. Separate licenses may apply for packages in `+fileExchange`. See the folders therein for details.
