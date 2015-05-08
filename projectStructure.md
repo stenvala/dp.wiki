@@ -38,7 +38,7 @@ Common utilities. Not special to this project necessarily. For example, nice rep
 
 ### `+fileExchange`
 
-Utilities from Matlab FileExchange.
+Utilities fetched from Matlab FileExchange.
 
 ## And other folders
 
