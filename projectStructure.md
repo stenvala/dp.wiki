@@ -4,7 +4,7 @@
 
 ## Classes and object in `dp`
 
-### `@Mesh`
+### `@mesh`
 
 Class for mesh related BASIC functionalities. This generates meshes for you and you can fetch the element topology etc.
 
