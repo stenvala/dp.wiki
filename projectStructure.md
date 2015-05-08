@@ -26,7 +26,7 @@ Your solvers are inherited from this. You may add methods to here if they are ge
 
 ### `+solvers`
 
-This is where you develop your solvers that the main programs in the `labs/lab_x_` folders use
+This is where you develop your solvers that the main programs in the `labs/lab_x_` folders use. Classes for Poisson (Laplace) solver and plane strain are readily made for you.
 
 ## Other packages
 
