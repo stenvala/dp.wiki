@@ -2,49 +2,51 @@
 
 `dp` is a Matlab package and thus put into a folder whose name is `+dp`. There are several classes and one sub-package that you will extend. 
 
-Classes:
+## Classes and object in `dp`
 
-## `@Mesh`
+### `@Mesh`
 
 Class for mesh related BASIC functionalities. This generates meshes for you and you can fetch the element topology etc.
 
-## `@meshManipulator`
+### `@meshManipulator`
 
 Includes mesh manipulators: for example possibility to remove elements from the mesh etc. Not needed in the labs of the course, but they are useful in other projects. You are not supposed to touch this.
 
-## `@dpMeshPro`
+### `@meshPro`
 
 Inherited from `dpMesh`. Students should add their mesh related methods here. For example, everything related to basis functions. This you don't need to worry about at all.
 
-## `@postProcess`
+### `@postProcess`
 
 Class for post processing services. You will develop this.
 
-## `@solverBase`
+### `@solverBase`
 
 Your solvers are inherited from this. You may add methods to here if they are general to solvers.
 
-## `+solvers`
+### `+solvers`
 
 This is where you develop your solvers that the main programs in the `labs/lab_x_` folders use
 
+## Other packages
+
 Then there are two more packages in the root
 
-## `+common`
+### `+common`
 
 Common utilities. Not special to this project necessarily. For example, nice replacement for Matlab's `figure`: `common.fig`.
 
-## `+fileExchange`
+### `+fileExchange`
 
 Utilities from Matlab FileExchange.
 
-And other folders
+## And other folders
 
-## `examples`
+### `examples`
 
 Some example scripts for dealing with the mesh object. One can learn from these in initialization of the domain and how to use `dp.@mesh` when implementing the solvers.
 
-## `labs`
+### `labs`
 
 Definitions for the computer labs with example main scripts. 
 
